@@ -1,6 +1,7 @@
 
 # UHERO REST-API Documentation
 **Base Url:** `https://api.uhero.hawaii.edu`
+
 For endpoints with parameters, the tables show the expected value with regular expression patterns.
 
 ## Category
