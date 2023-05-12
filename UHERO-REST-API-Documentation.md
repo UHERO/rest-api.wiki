@@ -386,7 +386,7 @@ This endpoint fetches all the geographies available for a particular category ID
 
 ***
 
-### Get Frequencies for a given category
+### Get Frequencies available in a category
 
 `GET /v1/category/freq?id={id}`
 
